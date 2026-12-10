@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-10T18:20:00.000Z" version="24.7.17" type="device">
+  <diagram id="seq-p7" name="Book Holiday Package Sequence">
+    <mxGraphModel dx="1100" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="sq_title" value="Sequence Diagram: Book Holiday Package (Project #7 | Mamoon)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="240" y="10" width="660" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_traveller" value="Traveller" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1B365D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="35" y="60" width="120" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_traveller_line" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#64748B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="108" as="sourcePoint"/>
+            <mxPoint x="95" y="790" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_ui" value="Web Portal
+(UI)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1B365D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="220" y="60" width="120" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_ui_line" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#64748B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="108" as="sourcePoint"/>
+            <mxPoint x="280" y="790" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_booking" value="Booking
+Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1B365D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="405" y="60" width="120" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_booking_line" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#64748B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="108" as="sourcePoint"/>
+            <mxPoint x="465" y="790" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_airline" value="Airline
+API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1B365D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="590" y="60" width="120" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_airline_line" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#64748B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="108" as="sourcePoint"/>
+            <mxPoint x="650" y="790" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_hotel" value="Hotel Partner
+API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1B365D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="775" y="60" width="120" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_hotel_line" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#64748B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="835" y="108" as="sourcePoint"/>
+            <mxPoint x="835" y="790" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_payment" value="Payment
+Gateway" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1B365D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="960" y="60" width="120" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="ll_payment_line" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#64748B;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="108" as="sourcePoint"/>
+            <mxPoint x="1020" y="790" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_box" value="alt  [Payment Approved]" style="shape=umlFrame;whiteSpace=wrap;html=1;width=170;height=26;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=6;fillColor=#F8FAFC;strokeColor=#1B365D;strokeWidth=1.5;fontStyle=1;fontSize=11;opacity=40;" vertex="1" parent="1">
+          <mxGeometry x="55" y="405" width="1030" height="355" as="geometry"/>
+        </mxCell>
+        <mxCell id="alt_divider" value="[else: Payment Failed / Timeout]" style="endArrow=none;dashed=1;html=1;strokeColor=#DC2626;strokeWidth=1.5;fontStyle=1;fontColor=#DC2626;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="55" y="585" as="sourcePoint"/>
+            <mxPoint x="1085" y="585" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" value="1. Select Holiday Package &amp; Dates" style="endArrow=block;endFill=1;html=1;strokeColor=#1E293B;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="145" as="sourcePoint"/>
+            <mxPoint x="280" y="145" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" value="2. POST /api/v1/bookings/initiate" style="endArrow=block;endFill=1;html=1;strokeColor=#1E293B;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="185" as="sourcePoint"/>
+            <mxPoint x="465" y="185" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" value="3. Check &amp; Hold Flight Seat" style="endArrow=block;endFill=1;html=1;strokeColor=#1E293B;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="225" as="sourcePoint"/>
+            <mxPoint x="650" y="225" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" value="4. Seat Hold ID (TTL 15 min)" style="endArrow=open;dashed=1;html=1;strokeColor=#0F766E;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="260" as="sourcePoint"/>
+            <mxPoint x="465" y="260" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m5" value="5. Check &amp; Hold Hotel Room" style="endArrow=block;endFill=1;html=1;strokeColor=#1E293B;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="295" as="sourcePoint"/>
+            <mxPoint x="835" y="295" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6" value="6. Room Hold ID (TTL 15 min)" style="endArrow=open;dashed=1;html=1;strokeColor=#0F766E;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="835" y="330" as="sourcePoint"/>
+            <mxPoint x="465" y="330" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m7" value="7. Authorize &amp; Charge Payment" style="endArrow=block;endFill=1;html=1;strokeColor=#1E293B;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="370" as="sourcePoint"/>
+            <mxPoint x="1020" y="370" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m8a" value="8a. Payment Success (Txn Ref)" style="endArrow=open;dashed=1;html=1;strokeColor=#0F766E;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="450" as="sourcePoint"/>
+            <mxPoint x="465" y="450" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m9a" value="9a. Confirm Flight &amp; Issue PNR" style="endArrow=block;endFill=1;html=1;strokeColor=#1E293B;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="485" as="sourcePoint"/>
+            <mxPoint x="650" y="485" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m10a" value="10a. Confirm Hotel Reservation" style="endArrow=block;endFill=1;html=1;strokeColor=#1E293B;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="520" as="sourcePoint"/>
+            <mxPoint x="835" y="520" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m11a" value="11a. Display Confirmed Itinerary &amp; Voucher" style="endArrow=open;dashed=1;html=1;strokeColor=#0F766E;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="555" as="sourcePoint"/>
+            <mxPoint x="95" y="555" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m8b" value="8b. Payment Declined / Timeout" style="endArrow=block;endFill=1;html=1;strokeColor=#DC2626;strokeWidth=1.4;fontSize=11;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="625" as="sourcePoint"/>
+            <mxPoint x="465" y="625" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m9b" value="9b. Release Flight Seat Hold" style="endArrow=block;endFill=1;html=1;strokeColor=#DC2626;strokeWidth=1.4;fontSize=11;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="660" as="sourcePoint"/>
+            <mxPoint x="650" y="660" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m10b" value="10b. Release Hotel Room Hold" style="endArrow=block;endFill=1;html=1;strokeColor=#DC2626;strokeWidth=1.4;fontSize=11;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="695" as="sourcePoint"/>
+            <mxPoint x="835" y="695" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m11b" value="11b. Show Payment Failure &amp; Retry Option" style="endArrow=block;endFill=1;html=1;strokeColor=#DC2626;strokeWidth=1.4;fontSize=11;fontColor=#DC2626;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="735" as="sourcePoint"/>
+            <mxPoint x="95" y="735" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
