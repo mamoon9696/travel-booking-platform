@@ -1,10 +1,11 @@
-# Software Requirements Specification (SRS) — v1.0
+# Software Requirements Specification (SRS) — v1.1
 ## Project #7: Travel & Tourism — Travel Booking Platform
 
 ### Document Revision History
 | Version | Date | Author(s) | Summary of Changes |
 | :--- | :--- | :--- | :--- |
 | v1.0 | 2026-12-01 | Ritu (Member 4) | Initial SRS baseline: Scope, User Classes, Core FR/NFRs, and initial interface overview. |
+| v1.1 | 2026-12-06 | Mamoon (Member 3) & Ritu (Member 4) | Post-Sprint 1 Review: Added complete Section 5 (Third-Party API Integration Requirements for Airline API, Hotel Partner API, and Payment Gateway), 15-min hold TTL, retry/circuit-breaker rules, and Agent cancellation policy. |
 
 ## 1. Introduction
 - **Purpose:** Define functional, non-functional, and third-party API integration requirements for the unified Travel Booking Platform.
@@ -25,6 +26,11 @@
 - **FR-06 (Confirmation & PNR Issuance):** After payment approval, the system shall confirm both airline PNR and hotel voucher and email a unified itinerary.
 - **FR-07 (Cancellation & Refund):** Travellers and Agents shall cancel eligible bookings according to partner policies and trigger automated payment refunds.
 - **FR-08 (Agent Package Management):** Agents shall create, update, publish, and archive curated holiday packages with configurable markup/commission.
+- **FR-09 (Automatic Hold Rollback (Sprint 1 Review)):** If payment fails, times out, or one partner fails to confirm, the system shall automatically release all held seats/rooms and notify the Traveller.
 
 ## 5. Third-Party API Integration Requirements (Mamoon — Member 3)
-- *Pending Sprint 1 Review: Detailed REST contracts, auth, timeouts, and Saga rollback rules.*
+- **Airline API:** REST/JSON over TLS 1.3, OAuth 2.0 Client Credentials, endpoints `/v2/flights/search`, `/v2/flights/hold`, `/v2/flights/ticket`, 4s/8s timeout, 2x backoff retry with Idempotency-Key.
+- **Hotel Partner API:** REST/JSON + Webhooks, API Key + HMAC-SHA256, 15-min room hold TTL, endpoints `/v1/hotels/availability`, `/v1/rooms/hold`, `/v1/reservations/confirm`, `/v1/reservations/cancel`.
+- **Payment Gateway API:** REST/JSON + Signed Webhooks, PCI-DSS tokenization, strict Idempotency-Key, 10s timeout, automated refund endpoint `/v1/refunds`.
+- **Saga Orchestration & Rollback:** Hold flight + hotel (15 min) -> Authorize/Capture payment -> Confirm PNR & hotel voucher. On failure, release both holds and refund automatically.
+- **Security:** Secrets stored in vault (never in Git), HMAC webhook verification with 5-min replay window, PII-redacted audit logs.
