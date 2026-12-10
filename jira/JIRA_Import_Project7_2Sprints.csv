@@ -1,0 +1,18 @@
+Issue Key,Issue Type,Summary,Epic Name,Epic Link,Priority,Story Points,Assignee,Sprint,Status,Description
+TBP-1,Epic,User & Agent Management,User & Agent Management,,High,,Ritu,,Done,"Role-based onboarding for Travellers, Agents, and Hotel Partners."
+TBP-2,Epic,"Flight, Hotel & Package Search","Flight, Hotel & Package Search",,High,,Ashwini,,Done,"Unified search, filtering, and UML modeling of core booking actors."
+TBP-3,Epic,Holiday Package Booking & Payment,Holiday Package Booking & Payment,,High,,Kushal,,Done,"End-to-end Book Holiday Package workflow, class model, and payment processing."
+TBP-4,Epic,Third-Party API Integrations,Third-Party API Integrations,,High,,Mamoon,,Done,"Airline API, Hotel Partner API, Payment Gateway integration specs & Saga rollback."
+TBP-5,Story,"Design Use Case Diagram (Traveller, Agent, Hotel Partner, Airline API)",,User & Agent Management,High,5,Ashwini,Sprint 1,Done,Deliver Draw.io Use Case diagram with <<include>> Payment and <<extend>> Cancel.
+TBP-6,Story,"Design Class Diagram (Booking, Package, Hotel, Flight, Payment)",,Holiday Package Booking & Payment,High,5,Kushal,Sprint 1,Done,"Deliver UML Class Diagram with attributes, methods, and multiplicities."
+TBP-7,Story,Draft Baseline SRS Document (v1.0) & Initialize Git Repo,,User & Agent Management,High,5,Ritu,Sprint 1,Done,Create IEEE-830 SRS v1.0 baseline and initialize Git repository with branching rules.
+TBP-8,Story,Define Unified Search & Filter Functional Requirements (FR-02/FR-03),,"Flight, Hotel & Package Search",Medium,3,Ashwini,Sprint 1,Done,"Specify search criteria for flights, hotels, and bundled tour packages."
+TBP-9,Story,"Configure JIRA Scrum Board, Epics & Sprint 1 Backlog",,User & Agent Management,Medium,3,Iqrar,Sprint 1,Done,"Set up 4 epics, estimate stories with Fibonacci points, and start Sprint 1."
+TBP-10,Story,Specify Airline & Hotel Partner API Contracts (Draft),,Third-Party API Integrations,High,5,Mamoon,Sprint 1,In Progress,Initial API auth & endpoint research; finalized after Sprint 1 Review feedback.
+TBP-11,Story,"Complete Third-Party API Integration Section in SRS (Airline, Hotel, Payment)",,Third-Party API Integrations,High,5,Mamoon,Sprint 2,Done,"Finalize OAuth2/HMAC auth, 15-min hold TTL, retry/circuit-breaker, and Saga rollback."
+TBP-12,Story,Design 'Book Holiday Package' Sequence Diagram,,Holiday Package Booking & Payment,High,5,Mamoon,Sprint 2,Done,Model Traveller -> UI -> Booking Service -> Airline/Hotel/Payment with alt Approved/Failed.
+TBP-13,Story,Update SRS to v1.1 after Sprint 1 Review & Commit via Git PR,,Third-Party API Integrations,High,5,Ritu,Sprint 2,Done,Merge API section + automatic hold rollback (FR-09) and tag v1.1 in Git.
+TBP-14,Story,"Define Cancellation, Refund & Audit Trail Requirements (FR-07/FR-10)",,Holiday Package Booking & Payment,Medium,3,Kushal,Sprint 2,Done,Document partner refund rules and booking state transition audit logs.
+TBP-15,Story,Finalize SRS v2.0 with Traceability Matrix after Sprint 2 Review,,Holiday Package Booking & Payment,High,5,Ritu,Sprint 2,Done,Link SRS requirements to JIRA Epics and Draw.io diagrams; tag v2.0 in Git.
+TBP-16,Story,Verify End-to-End Acceptance Criteria Across Diagrams & SRS,,"Flight, Hotel & Package Search",Medium,3,Ashwini,Sprint 2,Done,"Cross-check actors, classes, and sequence steps against Project #7 rubric."
+TBP-17,Story,Close Sprint 2 & Generate JIRA Velocity Tracking Report,,User & Agent Management,Medium,3,Iqrar,Sprint 2,Done,"Complete Sprint 2, export Velocity Chart (21 -> 29 pts, avg 25 pts/sprint)."

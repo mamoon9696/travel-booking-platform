@@ -1,0 +1,14 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+~$*.docx
+~$*.xlsx
+.vscode/
+
+# Secrets & Environment (never commit API keys)
+.env
+.env.local
+*.key
+*.pem

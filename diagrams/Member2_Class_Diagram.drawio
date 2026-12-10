@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-10T18:20:00.000Z" version="24.7.17" type="device">
+  <diagram id="class-p7" name="Class Diagram">
+    <mxGraphModel dx="1100" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="cl_title" value="Travel Booking Platform — Class Diagram (Project #7 | Kushal)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="240" y="10" width="650" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_traveller" value="Traveller" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#334155;fontColor=#FFFFFF;strokeColor=#1B365D;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="60" y="70" width="225" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_traveller_attrs" value="- travellerId: String
+- fullName: String
+- email: String
+- phone: String" style="text;strokeColor=#CBD5E1;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_traveller">
+          <mxGeometry x="0" y="30" width="225" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_traveller_meths" value="+ searchPackages(): List
++ bookPackage(): Booking
++ viewBookings(): List" style="text;strokeColor=#CBD5E1;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_traveller">
+          <mxGeometry x="0" y="114" width="225" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_booking" value="Booking" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1B365D;fontColor=#FFFFFF;strokeColor=#1B365D;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="410" y="60" width="245" height="216" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_booking_attrs" value="- bookingId: String
+- bookingDate: DateTime
+- travelStartDate: Date
+- status: BookingStatus
+- totalAmount: Decimal" style="text;strokeColor=#CBD5E1;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_booking">
+          <mxGeometry x="0" y="30" width="245" height="102" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_booking_meths" value="+ createBooking(): boolean
++ confirmBooking(): void
++ cancelBooking(): boolean
++ generateItinerary(): String" style="text;strokeColor=#CBD5E1;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_booking">
+          <mxGeometry x="0" y="132" width="245" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_payment" value="Payment" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0F766E;fontColor=#FFFFFF;strokeColor=#1B365D;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="780" y="60" width="245" height="216" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_payment_attrs" value="- paymentId: String
+- amount: Decimal
+- currency: String
+- method: String
+- status: PaymentStatus
+- transactionRef: String" style="text;strokeColor=#CBD5E1;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_payment">
+          <mxGeometry x="0" y="30" width="245" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_payment_meths" value="+ processPayment(): boolean
++ verifyTransaction(): boolean
++ refundPayment(): boolean" style="text;strokeColor=#CBD5E1;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_payment">
+          <mxGeometry x="0" y="150" width="245" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_package" value="Package" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1D4ED8;fontColor=#FFFFFF;strokeColor=#1B365D;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="60" y="410" width="235" height="198" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_package_attrs" value="- packageId: String
+- title: String
+- destination: String
+- durationDays: int
+- basePrice: Decimal" style="text;strokeColor=#CBD5E1;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_package">
+          <mxGeometry x="0" y="30" width="235" height="102" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_package_meths" value="+ getPackageDetails(): String
++ checkAvailability(): boolean
++ calculateTotalPrice(): Decimal" style="text;strokeColor=#CBD5E1;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_package">
+          <mxGeometry x="0" y="132" width="235" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_hotel" value="Hotel" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1D4ED8;fontColor=#FFFFFF;strokeColor=#1B365D;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="415" y="410" width="235" height="198" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_hotel_attrs" value="- hotelId: String
+- name: String
+- city: String
+- roomType: String
+- ratePerNight: Decimal" style="text;strokeColor=#CBD5E1;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_hotel">
+          <mxGeometry x="0" y="30" width="235" height="102" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_hotel_meths" value="+ checkRoomAvailability(): boolean
++ reserveRoom(): String
++ releaseRoom(): void" style="text;strokeColor=#CBD5E1;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_hotel">
+          <mxGeometry x="0" y="132" width="235" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_flight" value="Flight" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1D4ED8;fontColor=#FFFFFF;strokeColor=#1B365D;strokeWidth=1.5;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="780" y="410" width="245" height="198" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_flight_attrs" value="- flightId: String
+- airlineCode: String
+- origin: String
+- destination: String
+- fare: Decimal" style="text;strokeColor=#CBD5E1;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_flight">
+          <mxGeometry x="0" y="30" width="245" height="102" as="geometry"/>
+        </mxCell>
+        <mxCell id="cls_flight_meths" value="+ searchFlights(): List
++ holdSeat(): String
++ issuePNR(): String" style="text;strokeColor=#CBD5E1;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fontSize=11;fontColor=#0F172A;whiteSpace=wrap;html=0;" vertex="1" parent="cls_flight">
+          <mxGeometry x="0" y="132" width="245" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel1" value="1  creates  0..*" style="endArrow=open;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_traveller" target="cls_booking">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel2" value="1  paid by  1" style="endArrow=open;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_booking" target="cls_payment">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel3" value="0..*  includes  0..1" style="endArrow=open;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_booking" target="cls_package">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel4" value="0..*  reserves  0..*" style="endArrow=open;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_booking" target="cls_hotel">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel5" value="0..*  books  0..*" style="endArrow=open;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_booking" target="cls_flight">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel6" value="1  bundles  1..*" style="startArrow=diamondThin;startFill=1;endArrow=open;html=1;strokeColor=#1D4ED8;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_package" target="cls_hotel">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel7" value="1  bundles  1..*" style="startArrow=diamondThin;startFill=1;endArrow=open;html=1;strokeColor=#1D4ED8;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_package" target="cls_flight">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
